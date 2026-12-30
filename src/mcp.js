@@ -13,7 +13,7 @@ const TOOL_LIST = [
   {
     name: "audit_macos_tcc",
     description:
-      "Deterministic 10-rule macOS TCC Full Disk Access, Info.plist, entitlements.plist, Electron BrowserWindow, LaunchAgents persistence, and ~/.ssh/Keychain harvesting auditor.",
+      "Deterministic 10-rule macOS TCC Full Disk Access, Info.plist, entitlements.plist, Electron BrowserWindow, LaunchAgents persistence, and SSH or Keychain harvesting auditor.",
     annotations: {
       title: "10-Rule macOS TCC & Entitlements Security Audit",
       readOnlyHint: true,
@@ -35,7 +35,7 @@ const TOOL_LIST = [
   {
     name: "synthesize_macos_sandbox",
     description:
-      "Synthesize an Apple sandbox-exec Seatbelt .sb profile denying ~/.ssh/Keychains, minimal Hardened Runtime entitlements.plist, Electron BrowserWindow flags, and codesign preflight script.",
+      "Synthesize an Apple sandbox-exec Seatbelt .sb profile denying SSH and Keychain stores, minimal Hardened Runtime entitlements.plist, Electron BrowserWindow flags, and codesign preflight script.",
     annotations: {
       title: "macOS Seatbelt & Entitlements Hardening Synthesizer",
       readOnlyHint: true,

@@ -142,18 +142,29 @@ export function buildOpenApiSpec(baseUrl = CANONICAL_URL) {
       version: SERVICE_VERSION,
       description:
         "Deterministic 10-rule macOS TCC Full Disk Access, entitlements, Electron & LaunchAgents firewall, Apple Seatbelt sandbox synthesizer, and Jamf/Kandji TCO calculator.",
+      "x-guidance":
+        "Call FREE GET /api/sample/audit or POST /api/preview first. Paid Base USDC x402 routes (/api/tcc/audit, /api/tcc/harden, /api/tcc/tco, /api/tcc/fixtures) return HTTP 402 with PAYMENT-REQUIRED.",
+      contact: {
+        name: "Gewenbo (Psyverse)",
+        url: PAYMENT_PORTAL,
+        email: "gewenbo888@gmail.com",
+      },
     },
     servers: [{ url: baseUrl }],
     paths: {
       "/api/health": {
         get: {
+          operationId: "getTccGuardHealth",
           summary: "Service health & x402 treasury configuration",
+          security: [],
           responses: { 200: { description: "Healthy service metadata" } },
         },
       },
       "/api/sample/audit": {
         get: {
+          operationId: "getSampleTccAudit",
           summary: "Free calibrated sample macOS TCC & entitlement audit",
+          security: [],
           responses: {
             200: {
               description: "Sample audit JSON",
@@ -164,8 +175,12 @@ export function buildOpenApiSpec(baseUrl = CANONICAL_URL) {
       },
       "/api/tcc/audit": {
         post: {
+          operationId: "auditMacosTcc",
           summary: "Paid x402 ($0.002 Base USDC) 10-rule macOS TCC & entitlement audit",
-          "x-payment-info": { pricing: "$0.002 USDC", network: "eip155:8453" },
+          "x-payment-info": {
+            protocols: [{ x402: { network: "eip155:8453", asset: "USDC" } }],
+            price: { mode: "fixed", amount: "0.002", currency: "USD" },
+          },
           requestBody: {
             required: true,
             content: {
@@ -189,8 +204,12 @@ export function buildOpenApiSpec(baseUrl = CANONICAL_URL) {
       },
       "/api/tcc/harden": {
         post: {
+          operationId: "synthesizeMacosSandbox",
           summary: "Paid x402 ($0.003 Base USDC) synthesize Apple Seatbelt .sb profile & hardened entitlements",
-          "x-payment-info": { pricing: "$0.003 USDC", network: "eip155:8453" },
+          "x-payment-info": {
+            protocols: [{ x402: { network: "eip155:8453", asset: "USDC" } }],
+            price: { mode: "fixed", amount: "0.003", currency: "USD" },
+          },
           requestBody: {
             required: true,
             content: {
@@ -214,8 +233,12 @@ export function buildOpenApiSpec(baseUrl = CANONICAL_URL) {
       },
       "/api/tcc/tco": {
         post: {
+          operationId: "calculateTccTco",
           summary: "Paid x402 ($0.002 Base USDC) Jamf/Kandji MDM vs TccGuard TCO calculator",
-          "x-payment-info": { pricing: "$0.002 USDC", network: "eip155:8453" },
+          "x-payment-info": {
+            protocols: [{ x402: { network: "eip155:8453", asset: "USDC" } }],
+            price: { mode: "fixed", amount: "0.002", currency: "USD" },
+          },
           requestBody: {
             required: true,
             content: {
@@ -240,8 +263,12 @@ export function buildOpenApiSpec(baseUrl = CANONICAL_URL) {
       },
       "/api/tcc/fixtures": {
         get: {
+          operationId: "listTccFixtures",
           summary: "Paid x402 ($0.002 Base USDC) calibrated macOS TCC & Electron security fixtures",
-          "x-payment-info": { pricing: "$0.002 USDC", network: "eip155:8453" },
+          "x-payment-info": {
+            protocols: [{ x402: { network: "eip155:8453", asset: "USDC" } }],
+            price: { mode: "fixed", amount: "0.002", currency: "USD" },
+          },
           responses: {
             200: { description: "Fixtures JSON", content: { "application/json": { example: sampleFixtures } } },
             402: { description: "x402 Payment Required ($0.002 Base USDC)" },
