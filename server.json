@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/tccguard-x402",
+  "description": "macOS TCC Full Disk Access, entitlements, Electron & LaunchAgent firewall + Seatbelt sandbox generator.",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/tccguard-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tccguard.psyverse.fun/mcp"
+    }
+  ]
+}

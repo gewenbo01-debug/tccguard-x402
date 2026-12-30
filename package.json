@@ -1,0 +1,31 @@
+{
+  "name": "tccguard-x402",
+  "version": "1.0.0",
+  "description": "Zero-network macOS TCC Full Disk Access, Entitlements, Electron & LaunchAgent firewall, Apple Seatbelt sandbox-exec generator, and Jamf/Kandji ($8-$15/Mac/mo) TCO alternative via x402 ($0.002 Base USDC), Streamable HTTP MCP & CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "tccguard-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "macos-security",
+    "tcc-full-disk-access",
+    "macos-entitlements",
+    "sandbox-exec",
+    "launchagents",
+    "electron-security",
+    "ai-agent-tools",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
