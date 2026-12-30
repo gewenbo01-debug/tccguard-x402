@@ -3,6 +3,8 @@
 Deterministic sub-5ms firewall catching excessive macOS TCC permissions (`Full Disk Access`, `Screen Recording`, `Accessibility`), dangerous entitlements (`disable-library-validation`, `get-task-allow`, `allow-dyld-environment-variables`), unsandboxed Electron flags, silent `LaunchAgents` persistence, and `~/.ssh`/Keychain harvesting in coding-test apps, desktop AI tools, and `.pkg` installers.
 
 [![Glama MCP Connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/tccguard-x402/badge.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/tccguard-x402)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-tccguard-x402-e27dc21a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-tccguard-x402-e27dc21a)
+
 
 ## Links
 
