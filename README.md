@@ -10,7 +10,7 @@ Deterministic sub-5ms firewall catching excessive macOS TCC permissions (`Full D
 - **Streamable HTTP MCP:** `https://tccguard.psyverse.fun/mcp`
 - **x402 Discovery:** [tccguard.psyverse.fun/.well-known/x402.json](https://tccguard.psyverse.fun/.well-known/x402.json)
 - **OpenAPI 3.1:** [tccguard.psyverse.fun/openapi.json](https://tccguard.psyverse.fun/openapi.json)
-- **All-114-Kit Sovereign Bundle ($59):** [sovereign-ai.psyverse.fun](https://sovereign-ai.psyverse.fun)
+- **All-119-Kit Sovereign Bundle ($59):** [sovereign-ai.psyverse.fun](https://sovereign-ai.psyverse.fun)
 
 ## Paid x402 Endpoints (Base USDC `eip155:8453`)
 
