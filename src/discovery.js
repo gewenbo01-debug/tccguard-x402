@@ -306,6 +306,6 @@ ${TCCGUARD_GUIDES.map((g) => `- ${g.title}: ${baseUrl}/guides/${g.slug}`).join("
 ## Payment & Bundle
 - PayTo: ${PAY_TO_ADDRESS} (Base USDC)
 - Sovereign Portal: ${PAYMENT_PORTAL}
-- All-125-Kit Bundle: ${HUB_URL}
+- All-126-Kit Bundle: ${HUB_URL}
 `;
 }
